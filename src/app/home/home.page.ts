@@ -7,7 +7,9 @@ import { Component } from '@angular/core';
   standalone: false,
 })
 export class HomePage {
-
+  // Строковые переменные
+  title: string = 'Мое первое Ionic приложение';
+  +
   constructor() {}
 
 }
