@@ -115,11 +115,13 @@
           <ion-label position="floating">Год издания</ion-label>
           <ion-input [(ngModel)]="newRow.col4" type="text" placeholder="Введите год издания"></ion-input>
         </ion-item>
+        
         <ion-item>
           <ion-label position="floating">Статус</ion-label>
           <ion-input [(ngModel)]="newRow.col5" type="text" placeholder="Прочитано / Читаю / В планах"></ion-input>
         </ion-item>
       </ion-list>
+      
       <div style="margin-top: 20px;">
         <ion-button expand="block" (click)="addRow()" color="primary">
           <ion-icon name="checkmark" slot="start"></ion-icon>
